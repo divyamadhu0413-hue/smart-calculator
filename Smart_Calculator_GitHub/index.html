@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="A clean, responsive calculator built with HTML, CSS and JavaScript." />
+  <title>Smart Calculator</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="app">
+    <header class="topbar">
+      <div>
+        <p class="eyebrow">EVERYDAY TOOL</p>
+        <h1>Smart Calculator</h1>
+      </div>
+      <button id="themeToggle" class="icon-button" aria-label="Toggle theme" title="Toggle theme">☾</button>
+    </header>
+
+    <section class="calculator" aria-label="Calculator">
+      <div class="display">
+        <div id="previous" class="previous" aria-live="polite"></div>
+        <div id="current" class="current" aria-live="polite">0</div>
+      </div>
+
+      <div class="keypad">
+        <button class="key utility" data-action="clear">AC</button>
+        <button class="key utility" data-action="delete">DEL</button>
+        <button class="key utility" data-value="%">%</button>
+        <button class="key operator" data-value="÷">÷</button>
+
+        <button class="key" data-value="7">7</button>
+        <button class="key" data-value="8">8</button>
+        <button class="key" data-value="9">9</button>
+        <button class="key operator" data-value="×">×</button>
+
+        <button class="key" data-value="4">4</button>
+        <button class="key" data-value="5">5</button>
+        <button class="key" data-value="6">6</button>
+        <button class="key operator" data-value="−">−</button>
+
+        <button class="key" data-value="1">1</button>
+        <button class="key" data-value="2">2</button>
+        <button class="key" data-value="3">3</button>
+        <button class="key operator" data-value="+">+</button>
+
+        <button class="key span-two" data-value="0">0</button>
+        <button class="key" data-value=".">.</button>
+        <button class="key equals" data-action="equals">=</button>
+      </div>
+      <p class="hint">Tip: You can also use your keyboard.</p>
+    </section>
+
+    <footer>Built with HTML · CSS · JavaScript</footer>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
